@@ -7,9 +7,9 @@
 ## 2. Projects
 - Logged in user can create a project, edit details about project, delete project, and have it shown.
 
-## 3. Backing Projects & Rewards
-- Logged in users can back projects of their specified choice.
-- Logged in users can choose to update their project backing by either increasing it or decreasing it.
+## 3. Backing Projects
+- Logged in users can back projects of their specified choice and leave a comment of support.
+- Logged in users can choose to update their comment.
 - Logged in users can remove their funding prior to project funding end date.
 - Logged in users can view projects they have funded in their profile page.
 
