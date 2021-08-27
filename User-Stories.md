@@ -125,7 +125,7 @@ As a user, I would like to be able to delete my projects in case I don't want to
 **User Story**
 As a user, I would like to be able to see all my projects created.
 - [ ] The user can click on their profile page and all of their project will be shown in the created project section.
-- [ ] The user will be able to see it on the homepage under its specified category.
+
 
 ***Back a Project***
 
@@ -150,14 +150,8 @@ As a user, I would like to be able to edit the comment I have associated with my
 - [ ] The comment will become editable and once the user has finished edited, they can click submit.
 - [ ] The new comment will take place of the old comment.
 
-***Edit your backing***
+***Delete Backing***
 
 **User Story**
 As a user, I would like to be able to delete my backing
 - [ ] The user will be able to delete their backing by hitting the delete button on their profile page corresponding to the associated backing.
-
-***Viewing Categories***
-
-**User Story**
-As a user, I would like to be able to projects by searching through their specified category.
-- [ ] The user will be able to click on a category and have all the projects associated with that category populate.
